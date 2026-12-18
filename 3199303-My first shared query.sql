@@ -59,7 +59,8 @@ INSERT INTO ENROLMENT (StudentID, CourseID, Marks) VALUES
 
 SELECT *
 FROM STDENT
-WHERE Gender ='Female';
+WHERE Gender ='Female'
+LIKE;
 
 
 SELECT s.StudentID, s.StudentName, s.Gender, d.DepartmentName
