@@ -59,7 +59,7 @@ INSERT INTO ENROLMENT (StudentID, CourseID, Marks) VALUES
 
 SELECT *
 FROM STDENT
-WHERE;
+WHERE Gender ='';
 
 
 SELECT s.StudentID, s.StudentName, s.Gender, d.DepartmentName
